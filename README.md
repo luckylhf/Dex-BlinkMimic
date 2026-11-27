@@ -2,6 +2,8 @@
 
 基于 BlinkMimic 的 Dex 全身动作跟踪：导入机器人动作、训练策略、导出 ONNX，并通过 MuJoCo / ROS 回放和评测。训练核心来自 BlinkMimic `d264658`，Dex 资产与部署适配来自 Dex-SuperMimic。
 
+**本项目使用 Dex 29 轴版本。** 训练、ONNX 策略和仿真回放均使用 29 个可控关节，头部 `head_yaw_joint` 和 `head_pitch_joint` 在 [29 轴 URDF](assets/dex_evt/urdf/dex_29.urdf) 中固定。
+
 人体 BVH / SMPL-X 先在 [Dex-Retarget](https://github.com/luckylhf/Dex-Retarget) 转换并验收，本项目读取其机器人动作导出。
 
 ## 文档导航
